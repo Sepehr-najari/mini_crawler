@@ -1,0 +1,10 @@
+{
+  "Category_URL": "https://example.com/blog/category/tech",
+  "next_page_class": "a.next-page",
+  "post_url_class": "div.post-card > a",
+  "post_Frame_class": "article.post-body",
+  "title_class": "h1.post-title",
+  "author_class": "span.author-name",
+  "date_class": "time.publish-date",
+  "article_categories_class": "span.category-tag"
+}
